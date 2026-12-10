@@ -1,0 +1,5 @@
+name: hermes-local-rag
+version: "1.0.0"
+description: "A local RAG search tool for Hermes Agent"
+author: "Your Name"
+entrypoint: "__init__.py"
